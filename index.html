@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>YADI 야디 | 겨울 컬렉션 · 네오 리추얼 · 네오 제이드</title>
-<meta name="description" content="YADI의 겨울에 오신 걸 환영해요. 새로 나온 오브제 화병 네오 리추얼과 네오 제이드, 그리고 시계 화병 쿠션 향꽂이 컬렉션을 공식몰 스마트스토어 오늘의집에서 만나보세요.">
-<meta property="og:title" content="YADI 야디 | 겨울 컬렉션">
-<meta property="og:description" content="겨울에 처음 선보이는 두 오브제 화병, 네오 리추얼과 네오 제이드">
-<meta property="og:image" content="https://yadi-official.github.io/neo_hero.jpg">
+<title>YADI 야디 | 공간을 완성하는 마지막 조각 · 겨울 컬렉션</title>
+<meta name="description" content="YADI의 겨울에 오신 걸 환영해요. 스페이스 타임 시계, 오브제 화병, 소프트 렐릭 쿠션, 루미너스 쉘 향꽂이까지 공간을 완성하는 디자인 오브제를 공식몰 스마트스토어 오늘의집에서 만나보세요.">
+<meta property="og:title" content="YADI 야디 | 공간을 완성하는 마지막 조각">
+<meta property="og:description" content="YADI의 겨울에 오신 걸 환영해요">
+<meta property="og:image" content="https://yadi-official.github.io/hero_clock.jpg">
 <meta name="theme-color" content="#0D1522">
 <link rel="icon" href="logo_mark.png">
 <link rel="preload" href="yadi-a2z-800.otf" as="font" type="font/otf" crossorigin>
@@ -181,6 +181,56 @@ details p{padding:0 0 26px;color:var(--mute);max-width:40em}
 .biz{margin-top:56px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);font-size:13px;color:#8FA1B4;line-height:1.8}
 @media(max-width:700px){.ft-row{grid-template-columns:1fr}}
 
+
+/* brand hero */
+.hero h1.brand{font-size:clamp(56px,7vw,116px);line-height:1.18;letter-spacing:-.045em}
+.mosaic{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:4px}
+.mosaic figure:first-child{grid-row:1 / span 2}
+@media(max-width:860px){
+ .hero-grid{grid-template-columns:1fr}
+ .hero-copy{min-height:0;padding-top:48px;padding-bottom:40px}
+ .hero h1.brand{font-size:13vw}
+ .mosaic{position:relative;inset:auto;height:118vw;grid-template-columns:1.25fr 1fr}
+ .mosaic figure:nth-child(2){display:block}
+ .mosaic::after{display:none}
+ .mosaic figcaption{display:block;font-size:12px;left:12px;bottom:10px}
+}
+/* objects */
+.obj-track{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:56px}
+.obj{position:relative;overflow:hidden;background:var(--night);color:#fff;text-align:left;display:block;width:100%}
+.obj img{width:100%;aspect-ratio:3/4.4;object-fit:cover;opacity:.92;transition:transform 1s var(--ease),opacity .4s}
+.obj::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,21,34,0) 45%,rgba(13,21,34,.78) 100%)}
+.obj span{position:absolute;left:18px;right:18px;bottom:18px;z-index:2}
+.obj b{display:block;font-family:var(--fd);font-weight:800;font-size:clamp(26px,2.2vw,36px);letter-spacing:-.03em;line-height:1.1}
+.obj em{font-style:normal;font-family:var(--fb);font-size:14px;color:#D7E0EA}
+@media(hover:hover){.obj:hover img{transform:scale(1.05);opacity:1}}
+@media(max-width:860px){.obj-track{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.obj{scroll-snap-align:start}}
+/* new in */
+.newin{display:grid;grid-template-columns:4fr 8fr;gap:clamp(24px,4vw,64px);align-items:end}
+.newin .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ni a.pp{display:block}
+.ni h3{font-family:var(--fh);font-weight:600;font-size:20px;margin-top:16px}
+.ni p{color:var(--mute);font-size:15.5px;margin-top:4px}
+.ni .pr{font-family:var(--fh);margin-top:10px;font-size:17px}
+@media(max-width:860px){.newin{grid-template-columns:1fr}}
+/* clock */
+.clock{background:var(--night);color:#fff}
+.clock .lead{color:#C8D3DF}
+.clock-head{display:grid;grid-template-columns:6fr 5fr;gap:48px;align-items:end}
+.facts{list-style:none;border-top:1px solid rgba(255,255,255,.2)}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.2);font-size:16px}
+.facts li span:last-child{color:#C8D3DF}
+.clocks{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:64px}
+.clocks a{display:block}
+.clocks img{width:100%;aspect-ratio:2/3;object-fit:cover;background:#1A2638;transition:transform .8s var(--ease)}
+.clocks .im{overflow:hidden}
+.clocks h3{font-family:var(--fh);font-weight:600;font-size:16px;margin-top:14px}
+.clocks p{font-size:14px;color:#9FB0C2}
+@media(hover:hover){.clocks a:hover img{transform:scale(1.04)}}
+.clock-cta{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:48px;padding-top:28px;border-top:1px solid rgba(255,255,255,.2)}
+.clock-cta b{font-family:var(--fh);font-size:26px}
+@media(max-width:860px){.clock-head{grid-template-columns:1fr}.clocks{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:44%;overflow-x:auto;scroll-snap-type:x mandatory}.clocks a{scroll-snap-align:start}}
+
 .rise{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .rise.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.rise{opacity:1;transform:none}}
@@ -189,31 +239,32 @@ details p{padding:0 0 26px;color:var(--mute);max-width:40em}
 </head>
 <body>
 
-<div class="bar"><b>WINTER EDITION</b>&nbsp;&nbsp;네오 컬렉션 입고<span class="x">&nbsp;&nbsp;·&nbsp;&nbsp;공식몰 신규 가입 5,000원 쿠폰</span></div>
+<div class="bar"><b>WINTER 2026</b>&nbsp;&nbsp;YADI의 겨울에 오신 걸 환영해요<span class="x">&nbsp;&nbsp;·&nbsp;&nbsp;공식몰 신규 가입 5,000원 쿠폰</span></div>
 
 <header class="hd"><div class="wrap">
  <a class="logo" href="#top" aria-label="YADI 처음으로"><img src="logo_mark.png" alt="YADI" width="69" height="46"></a>
- <nav aria-label="메뉴"><a href="#neo">NEO</a><a href="#collection">컬렉션</a><a href="#review">후기</a><a href="#buy">구매처</a><a href="#faq">FAQ</a></nav>
+ <nav aria-label="메뉴"><a href="#objects">오브제</a><a href="#neo">신상</a><a href="#clock">시계</a><a href="#collection">컬렉션</a><a href="#review">후기</a><a href="#buy">구매처</a></nav>
  <a class="buy" href="#buy">구매하기</a>
 </div></header>
 
 <main id="top">
-<section class="hero" aria-label="겨울 컬렉션">
+<section class="hero" aria-label="YADI 겨울">
  <canvas id="snow" aria-hidden="true"></canvas>
  <div class="hero-grid">
   <div class="hero-copy">
    <div>
-    <h1>NEO<span>겨울에 처음 선보이는<br>두 오브제 화병</span></h1>
-    <p class="welcome">YADI의 겨울에 오신 걸 환영해요. 눈 내리는 한옥에서 만난 네오 리추얼과 네오 제이드를 먼저 소개할게요.</p>
+    <h1 class="brand">공간을<br>완성하는<br>마지막 조각</h1>
+    <p class="welcome">YADI의 겨울에 오신 걸 환영해요. 시계 화병 쿠션 향꽂이까지, 공간에 놓는 디자인 오브제를 만들어요.</p>
    </div>
    <div class="cta">
-    <a class="btn btn-snow" href="#neo">네오 컬렉션 보기 <span class="arrow">→</span></a>
-    <a class="btn btn-line" href="#collection">전체 컬렉션</a>
+    <a class="btn btn-snow" href="#objects">오브제 둘러보기 <span class="arrow">→</span></a>
+    <a class="btn btn-line" href="#neo">이번 겨울 신상</a>
    </div>
   </div>
-  <div class="hero-ph">
-   <figure><img src="neo_hero.jpg" alt="눈 덮인 정원에 놓인 네오 리추얼 화병" fetchpriority="high"><figcaption>NEO RITUAL</figcaption></figure>
-   <figure><img src="neo_jade_snow.jpg" alt="눈 내린 한옥 창가의 네오 제이드 화병"><figcaption>NEO JADE</figcaption></figure>
+  <div class="hero-ph mosaic">
+   <figure><img src="hero_clock.jpg" alt="선반 위의 스페이스 타임 시계 미드나잇" fetchpriority="high" style="object-position:70% 60%"><figcaption>SPACE TIME CLOCK</figcaption></figure>
+   <figure><img src="ez1.jpg" alt="흰 공간의 더 오키드 화병"><figcaption>THE ORCHID</figcaption></figure>
+   <figure><img src="neo_jade_snow.jpg" alt="눈 내린 한옥 창가의 네오 제이드"><figcaption>NEO JADE</figcaption></figure>
   </div>
  </div>
 </section>
@@ -227,40 +278,50 @@ details p{padding:0 0 26px;color:var(--mute);max-width:40em}
  </div>
 </section>
 
-<section class="sec neo" id="neo">
+<section class="sec" id="objects">
  <div class="wrap">
-  <div class="neo-head rise">
-   <div><h2 class="h2">질서와<br>자유</h2><p class="lead">같은 옥빛에서 출발한 두 개의 형태예요. 3D 프린터로 한 층씩 쌓아 만들어서 가까이 보면 결이 보여요.</p></div>
+  <div class="rise"><h2 class="h2">YADI의<br>오브제</h2><p class="lead">시간을 보여주는 시계, 꽃이 없어도 서 있는 화병, 화병 모양 쿠션, 향을 꽂는 조개, 작품처럼 거는 마그넷까지.</p></div>
+  <div class="obj-track">
+   <button class="obj" data-go="clock"><img src="pro_order.jpg" alt="" loading="lazy"><span><b>시계</b><em>스페이스 타임 시계 5종</em></span></button>
+   <button class="obj" data-go="vase"><img src="ez3.jpg" alt="" loading="lazy"><span><b>화병</b><em>오브제 화병 7종</em></span></button>
+   <button class="obj" data-go="cushion"><img src="cushion_r2.jpg" alt="" loading="lazy"><span><b>쿠션</b><em>소프트 렐릭 쿠션 세트</em></span></button>
+   <button class="obj" data-go="incense"><img src="shell.jpg" alt="" loading="lazy"><span><b>향꽂이</b><em>루미너스 쉘 인센스 홀더</em></span></button>
+   <button class="obj" data-go="art"><img src="magnetic_frame.jpg" alt="" loading="lazy"><span><b>아트</b><em>다윗 마그넷과 아트 프레임</em></span></button>
   </div>
+ </div>
+</section>
 
-  <article class="pair rise">
-   <a class="pp" href="https://www.yadi.co.kr/product/detail.html?product_no=35&utm_source=instagram&utm_medium=bio&utm_campaign=winter_landing" target="_blank" rel="noopener"><img src="neo_ritual.jpg" alt="눈 내린 한옥 창가의 네오 리추얼" loading="lazy"></a>
-   <div class="pt">
-    <div class="en">NEO<br>RITUAL</div>
-    <div class="ko">네오 리추얼</div>
-    <p class="one">고전적인 형태와 현대적인 디자인의 만남</p>
-    <ul><li><span>목선</span><span>세 겹의 띠</span></li><li><span>입구</span><span>팔각으로 펼쳐지는 입구</span></li><li><span>몸체</span><span>면으로 나뉜 몸체</span></li><li><span>소재</span><span>PETG · 물 사용 가능</span></li></ul>
-    <div class="price"><b>69,000원</b><a class="btn btn-ink" href="https://www.yadi.co.kr/product/detail.html?product_no=35&utm_source=instagram&utm_medium=bio&utm_campaign=winter_landing" target="_blank" rel="noopener">공식몰에서 보기 <span class="arrow">→</span></a></div>
-   </div>
-  </article>
+<section class="sec neo" id="neo" style="padding-top:0">
+ <div class="wrap newin">
+  <div class="rise"><h2 class="h2">이번 겨울<br>새 화병</h2><p class="lead">같은 옥빛에서 출발한 두 형태예요. 질서를 담은 네오 리추얼, 자유를 담은 네오 제이드.</p></div>
+  <div class="two rise">
+   <div class="ni"><a class="pp" href="https://www.yadi.co.kr/product/detail.html?product_no=35&utm_source=instagram&utm_medium=bio&utm_campaign=winter_landing" target="_blank" rel="noopener"><img src="neo_ritual.jpg" alt="눈 내린 한옥 창가의 네오 리추얼" loading="lazy"></a><h3>네오 리추얼</h3><p>세 겹의 띠와 팔각 입구 · PETG · 물 사용 가능</p><p class="pr">69,000원</p></div>
+   <div class="ni"><a class="pp" href="https://www.yadi.co.kr/product/detail.html?product_no=36&utm_source=instagram&utm_medium=bio&utm_campaign=winter_landing" target="_blank" rel="noopener"><img src="neo_jade.jpg" alt="한옥 반닫이 위의 네오 제이드" loading="lazy"></a><h3>네오 제이드</h3><p>물결처럼 열리는 입구 · PETG · 물 사용 가능</p><p class="pr">69,000원</p></div>
+  </div>
+ </div>
+</section>
 
-  <article class="pair rev rise">
-   <a class="pp" href="https://www.yadi.co.kr/product/detail.html?product_no=36&utm_source=instagram&utm_medium=bio&utm_campaign=winter_landing" target="_blank" rel="noopener"><img src="neo_jade.jpg" alt="한옥 반닫이 위의 네오 제이드" loading="lazy"></a>
-   <div class="pt">
-    <div class="en">NEO<br>JADE</div>
-    <div class="ko">네오 제이드</div>
-    <p class="one">꽃잎처럼 열리는 물결의 입구</p>
-    <ul><li><span>입구</span><span>물결처럼 열리는 입구</span></li><li><span>몸체</span><span>세로로 흐르는 굴곡</span></li><li><span>실루엣</span><span>바닥까지 이어지는 선</span></li><li><span>소재</span><span>PETG · 물 사용 가능</span></li></ul>
-    <div class="price"><b>69,000원</b><a class="btn btn-ink" href="https://www.yadi.co.kr/product/detail.html?product_no=36&utm_source=instagram&utm_medium=bio&utm_campaign=winter_landing" target="_blank" rel="noopener">공식몰에서 보기 <span class="arrow">→</span></a></div>
-   </div>
-  </article>
+<section class="sec clock" id="clock">
+ <div class="wrap">
+  <div class="clock-head rise">
+   <div><h2 class="h2">SPACE<br>TIME CLOCK</h2><p class="lead">책상 위에도, 벽에도. 다섯 가지 다이얼의 스페이스 타임 시계예요.</p></div>
+   <ul class="facts"><li><span>설치</span><span>2WAY · 책상과 벽</span></li><li><span>초침</span><span>무소음</span></li><li><span>다이얼</span><span>미드나잇 오더 코스믹 선셋 야디</span></li></ul>
+  </div>
+  <div class="clocks rise">
+   <a href="https://www.yadi.co.kr/product/detail.html?product_no=32&utm_source=instagram&utm_medium=bio&utm_campaign=winter_landing" target="_blank" rel="noopener"><div class="im"><img src="pro_midnight.jpg" alt="스페이스 타임 시계 미드나잇" loading="lazy"></div><h3>미드나잇</h3><p>블랙 다이얼과 투명 돔</p></a>
+   <a href="https://www.yadi.co.kr/product/detail.html?product_no=30&utm_source=instagram&utm_medium=bio&utm_campaign=winter_landing" target="_blank" rel="noopener"><div class="im"><img src="pro_order.jpg" alt="스페이스 타임 시계 오더" loading="lazy"></div><h3>오더</h3><p>겹겹이 이어지는 실버 링</p></a>
+   <a href="https://www.yadi.co.kr/product/detail.html?product_no=29&utm_source=instagram&utm_medium=bio&utm_campaign=winter_landing" target="_blank" rel="noopener"><div class="im"><img src="pro_cosmic.jpg" alt="스페이스 타임 시계 코스믹" loading="lazy"></div><h3>코스믹</h3><p>보라와 옐로의 우주빛</p></a>
+   <a href="https://www.yadi.co.kr/product/detail.html?product_no=28&utm_source=instagram&utm_medium=bio&utm_campaign=winter_landing" target="_blank" rel="noopener"><div class="im"><img src="pro_sunset.jpg" alt="스페이스 타임 시계 선셋" loading="lazy"></div><h3>선셋</h3><p>노을처럼 번지는 퍼플 레드</p></a>
+   <a href="https://www.yadi.co.kr/product/detail.html?product_no=27&utm_source=instagram&utm_medium=bio&utm_campaign=winter_landing" target="_blank" rel="noopener"><div class="im"><img src="clock_yadi.jpg" alt="스페이스 타임 시계 야디" loading="lazy"></div><h3>야디</h3><p>레드에서 블루로 번지는 다이얼</p></a>
+  </div>
+  <div class="clock-cta"><b>159,000원</b><a class="btn btn-snow" href="https://www.yadi.co.kr/product/detail.html?product_no=32&utm_source=instagram&utm_medium=bio&utm_campaign=winter_landing" target="_blank" rel="noopener">시계 보러가기 <span class="arrow">→</span></a></div>
  </div>
 </section>
 
 <section class="inter" aria-label="YADI">
  <img src="neo_snow_room.jpg" alt="" loading="lazy">
  <canvas id="snow2" aria-hidden="true"></canvas>
- <div class="wrap rise"><p>공간을 완성하는<br>마지막 조각</p><small>시계 화병 쿠션 향꽂이 그리고 작품 같은 마그넷까지</small></div>
+ <div class="wrap rise"><p>IN ORDER,<br>A PULSE OF FREEDOM</p><small>질서 안에서 자유롭게</small></div>
 </section>
 
 <section class="sec col" id="collection">
@@ -271,7 +332,9 @@ details p{padding:0 0 26px;color:var(--mute);max-width:40em}
     <button class="on" data-f="all" role="tab" aria-selected="true">전체</button>
     <button data-f="vase" role="tab" aria-selected="false">화병</button>
     <button data-f="clock" role="tab" aria-selected="false">시계</button>
-    <button data-f="object" role="tab" aria-selected="false">쿠션 · 소품</button>
+    <button data-f="cushion" role="tab" aria-selected="false">쿠션</button>
+    <button data-f="incense" role="tab" aria-selected="false">향꽂이</button>
+    <button data-f="art" role="tab" aria-selected="false">아트</button>
    </div>
   </div>
   <div class="grid" id="grid"></div>
@@ -337,7 +400,7 @@ var P=[
  [35,'neo_ritual_card.jpg','네오 리추얼','세 겹의 띠와 팔각 입구','69,000원','','vase','NEW'],
  [36,'neo_jade_card.jpg','네오 제이드','물결처럼 열리는 입구','69,000원','','vase','NEW'],
  [13,'orchid.jpg','더 오키드','흐르는 곡선의 오브제 화병','89,000원','','vase','BEST'],
- [31,'cushion.jpg','소프트 렐릭 쿠션 세트','화병 모양 실버 쿠션과 키링','35,100원','39,000원','object','10%'],
+ [31,'cushion.jpg','소프트 렐릭 쿠션 세트','화병 모양 실버 쿠션과 키링','35,100원','39,000원','cushion','10%'],
  [32,'pro_midnight.jpg','스페이스 타임 시계 미드나잇','블랙 다이얼과 투명 돔','159,000원','','clock',''],
  [30,'pro_order.jpg','스페이스 타임 시계 오더','겹겹이 이어지는 실버 링','159,000원','','clock','BEST'],
  [15,'frostlily.jpg','프로스트 릴리','진주빛으로 흐르는 실루엣','69,000원','','vase',''],
@@ -347,9 +410,9 @@ var P=[
  [29,'pro_cosmic.jpg','스페이스 타임 시계 코스믹','보라와 옐로의 우주빛 다이얼','159,000원','','clock',''],
  [28,'pro_sunset.jpg','스페이스 타임 시계 선셋','노을처럼 번지는 퍼플 레드','159,000원','','clock',''],
  [27,'clock_yadi.jpg','스페이스 타임 시계 야디','레드에서 블루로 번지는 다이얼','159,000원','','clock',''],
- [25,'shell.jpg','루미너스 쉘 인센스 홀더','조개를 닮은 향꽂이 오브제','25,000원','','object',''],
- [33,'pop_magnet.jpg','팝 클래식 스컬프처 마그넷','9가지 컬러의 다윗 조각 마그넷','29,000원','','object',''],
- [34,'magnetic_frame.jpg','마그네틱 아트 프레임','블랙 화이트 2가지 컬러','59,000원','','object','']
+ [25,'shell.jpg','루미너스 쉘 인센스 홀더','조개를 닮은 향꽂이 오브제','25,000원','','incense',''],
+ [33,'pop_magnet.jpg','팝 클래식 스컬프처 마그넷','9가지 컬러의 다윗 조각 마그넷','29,000원','','art',''],
+ [34,'magnetic_frame.jpg','마그네틱 아트 프레임','블랙 화이트 2가지 컬러','59,000원','','art','']
 ];
 var g=document.getElementById('grid');
 g.innerHTML=P.map(function(p){var t=p[7]?'<span class="tag'+(p[7]==='NEW'||p[7]==='10%'?' red':'')+'">'+p[7]+'</span>':'';
@@ -358,6 +421,7 @@ var cnt=document.getElementById('count');
 document.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){
  document.querySelectorAll('.filters button').forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});
  var f=b.dataset.f,n=0;document.querySelectorAll('.card').forEach(function(c){var s=f==='all'||c.dataset.c===f;c.classList.toggle('hide',!s);if(s)n++});cnt.textContent=n+'개의 오브제';});});
+document.querySelectorAll('.obj').forEach(function(o){o.addEventListener('click',function(){var b=document.querySelector('.filters button[data-f="'+o.dataset.go+'"]');if(b)b.click();document.getElementById('collection').scrollIntoView({behavior:'smooth'})})});
 // current solar term
 var now=new Date(),cur=null;document.querySelectorAll('.term').forEach(function(t){if(new Date(t.dataset.d+'T00:00:00+09:00')<=now)cur=t});
 (cur||document.querySelector('.term')).classList.add('now');
